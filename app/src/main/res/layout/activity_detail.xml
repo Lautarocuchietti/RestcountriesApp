@@ -4,56 +4,61 @@
     android:padding="16dp">
 
     <LinearLayout
-        android:orientation="vertical"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
 
         <ImageView
             android:id="@+id/ivFlag"
             android:layout_width="200dp"
             android:layout_height="120dp"
             android:layout_gravity="center"
-            android:scaleType="fitXY"/>
+            android:scaleType="fitXY" />
 
         <TextView
-            android:id="@+id/tvName"
+            android:id="@+id/tvCountryName"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:textSize="20sp"
-            android:textStyle="bold"
             android:gravity="center"
-            android:paddingTop="8dp"/>
+            android:paddingTop="8dp"
+            android:textSize="20sp"
+            android:textStyle="bold" />
 
-        <TextView android:id="@+id/tvCapital"
+        <TextView
+            android:id="@+id/tvCapital"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Capital:"/>
+            android:text="Capital:" />
 
-        <TextView android:id="@+id/tvPopulation"
+        <TextView
+            android:id="@+id/tvPopulation"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Población:"/>
+            android:text="Población:" />
 
-        <TextView android:id="@+id/tvRegion"
+        <TextView
+            android:id="@+id/tvRegion"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Región:"/>
+            android:text="Región:" />
 
-        <TextView android:id="@+id/tvSubregion"
+        <TextView
+            android:id="@+id/tvSubregion"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Subregión:"/>
+            android:text="Subregión:" />
 
-        <TextView android:id="@+id/tvLanguages"
+        <TextView
+            android:id="@+id/tvLanguages"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Idiomas:"/>
+            android:text="Idiomas:" />
 
-        <TextView android:id="@+id/tvCurrencies"
+        <TextView
+            android:id="@+id/tvCurrencies"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Moneda:"/>
-
+            android:text="Moneda:" />
 
 
     </LinearLayout>
